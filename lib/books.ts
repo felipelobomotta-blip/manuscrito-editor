@@ -1,16 +1,9 @@
 import fs from "fs";
 import path from "path";
-import type { BookTree, Book, Chapter, Suggestion } from "./types";
+import type { BookTree, Book, Chapter } from "./types";
+import { getSuggestionsForChapter } from "./suggestions";
 
 const BOOKS_DIR = process.env.BOOKS_DIR || path.join(process.cwd(), "livros");
-
-// Temporary stub until Task 3 creates the real module
-function getSuggestionsStub(
-  _bookSlug: string,
-  _chapterSlug: string
-): Suggestion[] {
-  return [];
-}
 
 /**
  * Derive a human-readable title from a folder name.
@@ -118,7 +111,7 @@ function scanBook(bookSlug: string): Book | null {
   const chapters: Chapter[] = chapterFiles.map((filename) => {
     const slug = filename.replace(/\.md$/, "");
     const filePath = path.join(chapterDir, filename);
-    const suggestions = getSuggestionsStub(bookSlug, slug);
+    const suggestions = getSuggestionsForChapter(bookSlug, slug);
     const pendingCount = suggestions.filter(
       (s) => s.status === "pending"
     ).length;
