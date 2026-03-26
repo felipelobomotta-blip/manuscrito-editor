@@ -64,3 +64,18 @@ body {
   background-color: rgba(239, 68, 68, 0.2);
   text-decoration: line-through;
 }
+
+@keyframes slide-in {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+.animate-slide-in {
+  animation: slide-in 0.2s ease-out;
+}

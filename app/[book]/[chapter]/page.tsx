@@ -1,4 +1,5 @@
 import { Reader } from "@/components/Reader";
+import { Panel } from "@/components/Panel";
 import { getBookTree } from "@/lib/books";
 
 interface PageProps {
@@ -20,6 +21,7 @@ export default async function ChapterPage({ params }: PageProps) {
           chapterSlug={chapter}
         />
       </div>
+      <Panel />
     </div>
   );
 }
