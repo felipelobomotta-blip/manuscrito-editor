@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+:root {
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-serif: "Lora", Georgia, serif;
+  --color-amber-highlight: rgba(245, 158, 11, 0.2);
+  --color-amber-highlight-hover: rgba(245, 158, 11, 0.35);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+.prose-reader {
+  font-family: var(--font-serif);
+  font-size: 18px;
+  line-height: 1.8;
+  color: #e4e4e7;
+}
+
+.prose-reader h1,
+.prose-reader h2,
+.prose-reader h3 {
+  font-family: var(--font-sans);
+  color: #fafafa;
+  margin-top: 2em;
+  margin-bottom: 0.5em;
+}
+
+.prose-reader h1 { font-size: 1.8rem; font-weight: 700; }
+.prose-reader h2 { font-size: 1.4rem; font-weight: 600; }
+.prose-reader h3 { font-size: 1.2rem; font-weight: 600; }
+
+.prose-reader p {
+  margin-bottom: 1.2em;
+}
+
+.prose-reader blockquote {
+  border-left: 3px solid #f59e0b;
+  padding-left: 1em;
+  color: #a1a1aa;
+  font-style: italic;
+}
+
+.prose-reader strong { color: #fafafa; }
+
+.suggestion-highlight {
+  background-color: var(--color-amber-highlight);
+  cursor: pointer;
+  border-radius: 2px;
+  transition: background-color 0.15s;
+}
+
+.suggestion-highlight:hover {
+  background-color: var(--color-amber-highlight-hover);
+}
+
+.diff-add {
+  background-color: rgba(34, 197, 94, 0.2);
+  text-decoration: none;
+}
+
+.diff-remove {
+  background-color: rgba(239, 68, 68, 0.2);
+  text-decoration: line-through;
+}
