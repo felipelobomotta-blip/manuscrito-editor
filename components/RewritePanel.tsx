@@ -1,9 +1,9 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useRef, useEffect } from "react";
 import { useEditor } from "./EditorProvider";
 import { DiffView } from "./DiffView";
-import type { RewriteOption, RewriteResponse } from "@/lib/types";
+import type { RewriteOption } from "@/lib/types";
 
 export function RewritePanel() {
   const { panel, closePanel, triggerRefresh } = useEditor();
@@ -12,6 +12,15 @@ export function RewritePanel() {
   const [loading, setLoading] = useState(false);
   const [showDiff, setShowDiff] = useState<Record<string, boolean>>({});
   const [saved, setSaved] = useState(false);
+  const [statusMsg, setStatusMsg] = useState("");
+  const pollRef = useRef<ReturnType<typeof setInterval> | null>(null);
+
+  // Cleanup polling on unmount
+  useEffect(() => {
+    return () => {
+      if (pollRef.current) clearInterval(pollRef.current);
+    };
+  }, []);
 
   if (panel.type !== "rewrite") return null;
 
@@ -20,9 +29,11 @@ export function RewritePanel() {
     setLoading(true);
     setOptions([]);
     setSaved(false);
+    setStatusMsg("Enviando pro Claude Code...");
 
     const context = panel.chapterContent.slice(0, 4000);
 
+    // Send request — this creates a file for Claude Code to process
     const res = await fetch("/api/rewrite", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
@@ -31,12 +42,31 @@ export function RewritePanel() {
         comment,
         chapterContext: context,
         bookTitle: panel.bookTitle,
+        bookSlug: panel.bookSlug,
+        chapterSlug: panel.chapterSlug,
       }),
     });
 
-    const data: RewriteResponse = await res.json();
-    setOptions(data.options);
-    setLoading(false);
+    const { id } = await res.json();
+    setStatusMsg("Aguardando Claude Code processar...");
+
+    // Poll for response
+    pollRef.current = setInterval(async () => {
+      try {
+        const pollRes = await fetch(`/api/rewrite?id=${id}`);
+        const data = await pollRes.json();
+
+        if (data.status === "done" && data.options) {
+          if (pollRef.current) clearInterval(pollRef.current);
+          pollRef.current = null;
+          setOptions(data.options);
+          setLoading(false);
+          setStatusMsg("");
+        }
+      } catch {
+        // Ignore poll errors
+      }
+    }, 2000);
   };
 
   const handleUse = async (option: RewriteOption) => {
@@ -69,9 +99,9 @@ export function RewritePanel() {
           Trecho selecionado
         </label>
         <p className="mt-1 text-sm text-zinc-400 font-serif italic border-l-2 border-zinc-700 pl-3">
-          &ldquo;{panel.selectedText.length > 200
-            ? panel.selectedText.slice(0, 200) + "..."
-            : panel.selectedText}&rdquo;
+          {panel.selectedText.length > 200
+            ? `"${panel.selectedText.slice(0, 200)}..."`
+            : `"${panel.selectedText}"`}
         </p>
       </div>
 
@@ -82,7 +112,7 @@ export function RewritePanel() {
         <textarea
           value={comment}
           onChange={(e) => setComment(e.target.value)}
-          placeholder="Ex: mais tens&#227;o, di&#225;logo mais natural, cortar repeti&#231;&#227;o..."
+          placeholder="Ex: mais tensao, dialogo mais natural, cortar repeticao..."
           className="mt-1 w-full h-24 bg-zinc-800 border border-zinc-700 rounded-lg px-3 py-2 text-sm text-zinc-200 placeholder-zinc-600 focus:outline-none focus:border-amber-500 resize-none"
         />
       </div>
@@ -92,8 +122,15 @@ export function RewritePanel() {
         disabled={loading || !comment.trim()}
         className="w-full py-2 bg-amber-600 hover:bg-amber-500 disabled:bg-zinc-700 disabled:text-zinc-500 text-white text-sm font-medium rounded-lg transition-colors"
       >
-        {loading ? "Gerando op&#231;&#245;es..." : "Gerar op&#231;&#245;es"}
+        {loading ? "Aguardando Claude Code..." : "Gerar opcoes"}
       </button>
+
+      {statusMsg && loading && (
+        <div className="flex items-center gap-2 text-sm text-zinc-500">
+          <div className="w-3 h-3 border-2 border-amber-500 border-t-transparent rounded-full animate-spin" />
+          {statusMsg}
+        </div>
+      )}
 
       {options.length > 0 && (
         <div className="space-y-3 pt-2">
@@ -104,7 +141,7 @@ export function RewritePanel() {
             >
               <div className="flex items-center justify-between mb-2">
                 <span className="text-xs font-medium text-amber-400">
-                  Op&#231;&#227;o {i + 1}: {opt.approach}
+                  Opcao {i + 1}: {opt.approach}
                 </span>
                 <button
                   onClick={() => toggleDiff(opt.id)}
