@@ -65,28 +65,28 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CHAT-01 | TBD | Pending |
-| CHAT-02 | TBD | Pending |
-| CHAT-03 | TBD | Pending |
-| CHAT-04 | TBD | Pending |
-| AGNT-01 | TBD | Pending |
-| AGNT-02 | TBD | Pending |
-| AGNT-03 | TBD | Pending |
-| FILE-01 | TBD | Pending |
-| FILE-02 | TBD | Pending |
-| FILE-03 | TBD | Pending |
-| FILE-04 | TBD | Pending |
-| LAYO-01 | TBD | Pending |
-| LAYO-02 | TBD | Pending |
-| LAYO-03 | TBD | Pending |
-| CLEN-01 | TBD | Pending |
-| CLEN-02 | TBD | Pending |
+| CHAT-01 | Phase 2 | Pending |
+| CHAT-02 | Phase 1 | Pending |
+| CHAT-03 | Phase 2 | Pending |
+| CHAT-04 | Phase 1 | Pending |
+| AGNT-01 | Phase 3 | Pending |
+| AGNT-02 | Phase 2 | Pending |
+| AGNT-03 | Phase 3 | Pending |
+| FILE-01 | Phase 2 | Pending |
+| FILE-02 | Phase 2 | Pending |
+| FILE-03 | Phase 4 | Pending |
+| FILE-04 | Phase 4 | Pending |
+| LAYO-01 | Phase 3 | Pending |
+| LAYO-02 | Phase 3 | Pending |
+| LAYO-03 | Phase 3 | Pending |
+| CLEN-01 | Phase 4 | Pending |
+| CLEN-02 | Phase 4 | Pending |
 
 **Coverage:**
 - v1 requirements: 16 total
-- Mapped to phases: 0
-- Unmapped: 16
+- Mapped to phases: 16
+- Unmapped: 0
 
 ---
 *Requirements defined: 2026-03-27*
-*Last updated: 2026-03-27 after initial definition*
+*Last updated: 2026-03-27 — traceability filled after roadmap creation*

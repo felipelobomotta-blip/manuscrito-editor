@@ -1,0 +1,64 @@
+# Project State
+
+## Project Reference
+
+See: .planning/PROJECT.md (updated 2026-03-27)
+
+**Core value:** Chat interface that feels like talking to Claude Code directly — with full book-genesis pipeline access — in a browser with the manuscript visible beside it.
+**Current focus:** Phase 1 — Foundation
+
+## Current Position
+
+Phase: 1 of 4 (Foundation)
+Plan: 0 of TBD in current phase
+Status: Ready to plan
+Last activity: 2026-03-27 — Roadmap created, ready to plan Phase 1
+
+Progress: [░░░░░░░░░░] 0%
+
+## Performance Metrics
+
+**Velocity:**
+- Total plans completed: 0
+- Average duration: -
+- Total execution time: 0 hours
+
+**By Phase:**
+
+| Phase | Plans | Total | Avg/Plan |
+|-------|-------|-------|----------|
+| - | - | - | - |
+
+**Recent Trend:**
+- Last 5 plans: none yet
+- Trend: -
+
+*Updated after each plan completion*
+
+## Accumulated Context
+
+### Decisions
+
+Decisions are logged in PROJECT.md Key Decisions table.
+Recent decisions affecting current work:
+
+- Pending: Claude Code CLI via SDK/spawn vs Anthropic API directly
+- Pending: Chat replaces old suggestion/rewrite system
+- Pending: Persistent session per tab
+- Pending: User selects working directory
+
+### Pending Todos
+
+None yet.
+
+### Blockers/Concerns
+
+- Verify `@anthropic-ai/claude-agent-sdk` package name resolves correctly before Phase 1 install
+- Next.js 16.2.x streaming behavior in production mode — validate with `next build && next start` before Phase 2 is done
+- DiffView component API not yet inspected — read before Phase 4 wires it
+
+## Session Continuity
+
+Last session: 2026-03-27
+Stopped at: Roadmap created, STATE.md initialized
+Resume file: None
