@@ -8,9 +8,9 @@
 ### Chat & Session
 
 - [ ] **CHAT-01**: User can send messages via chat interface and receive streaming token responses
-- [ ] **CHAT-02**: Session persists across messages within the same browser tab (resume via sessionId)
+- [x] **CHAT-02**: Session persists across messages within the same browser tab (resume via sessionId)
 - [ ] **CHAT-03**: User can abort/cancel generation mid-stream
-- [ ] **CHAT-04**: User can select working directory (book folder) before starting a session
+- [x] **CHAT-04**: User can select working directory (book folder) before starting a session
 
 ### Agent Visibility
 
@@ -66,9 +66,9 @@
 | Requirement | Phase | Status |
 |-------------|-------|--------|
 | CHAT-01 | Phase 2 | Pending |
-| CHAT-02 | Phase 1 | Pending |
+| CHAT-02 | Phase 1 | Complete |
 | CHAT-03 | Phase 2 | Pending |
-| CHAT-04 | Phase 1 | Pending |
+| CHAT-04 | Phase 1 | Complete |
 | AGNT-01 | Phase 3 | Pending |
 | AGNT-02 | Phase 2 | Pending |
 | AGNT-03 | Phase 3 | Pending |

@@ -6,7 +6,7 @@ Replace the old JSON-based suggestion system with a persistent Claude Code CLI c
 
 ## Phases
 
-- [ ] **Phase 1: Foundation** - Server-side session store, file watcher, and event bus
+- [x] **Phase 1: Foundation** - Server-side session store, file watcher, and event bus (completed 2026-03-28)
 - [ ] **Phase 2: API Layer** - Streaming chat route, file-change SSE, session endpoint
 - [ ] **Phase 3: Chat UI** - ChatPanel, SessionContext, book picker, agent visibility
 - [ ] **Phase 4: Integration** - DiffView wiring, FloatingToolbar, sidebar context, cleanup
@@ -24,7 +24,7 @@ Replace the old JSON-based suggestion system with a persistent Claude Code CLI c
 **Plans**: 2 plans
 Plans:
 - [x] 01-01-PLAN.md — Install packages, update next.config.ts, create lib/event-bus.ts
-- [ ] 01-02-PLAN.md — Create lib/session-store.ts and lib/file-watcher.ts
+- [x] 01-02-PLAN.md — Create lib/session-store.ts and lib/file-watcher.ts
 **UI hint**: no
 
 ### Phase 2: API Layer
@@ -68,7 +68,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 1/2 | In Progress|  |
+| 1. Foundation | 2/2 | Complete   | 2026-03-28 |
 | 2. API Layer | 0/TBD | Not started | - |
 | 3. Chat UI | 0/TBD | Not started | - |
 | 4. Integration | 0/TBD | Not started | - |
