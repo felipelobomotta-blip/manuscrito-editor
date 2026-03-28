@@ -55,7 +55,7 @@ Plans:
   5. Side-by-side layout renders chat panel and manuscript reader simultaneously; sidebar book/chapter navigation remains functional
 **Plans**: 5 plans
 Plans:
-- [ ] 03-01-PLAN.md — Create lib/chat-types.ts — shared SSE types, ChatMessage union, skill detection
+- [x] 03-01-PLAN.md — Create lib/chat-types.ts — shared SSE types, ChatMessage union, skill detection
 - [ ] 03-02-PLAN.md — Create components/SessionContext.tsx — session lifecycle, SSE streaming, file events
 - [ ] 03-03-PLAN.md — Create components/ToolCallCard.tsx + components/SkillBadge.tsx — agent visibility
 - [ ] 03-04-PLAN.md — Create components/ChatPanel.tsx + components/BookPicker.tsx — full chat interface
@@ -80,5 +80,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-28 |
 | 2. API Layer | 3/3 | Complete   | 2026-03-28 |
-| 3. Chat UI | 0/5 | Not started | - |
+| 3. Chat UI | 1/5 | In Progress|  |
 | 4. Integration | 0/TBD | Not started | - |

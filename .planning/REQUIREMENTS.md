@@ -14,9 +14,9 @@
 
 ### Agent Visibility
 
-- [ ] **AGNT-01**: Chat displays tool calls inline (file edits, reads, commands Claude is executing)
+- [x] **AGNT-01**: Chat displays tool calls inline (file edits, reads, commands Claude is executing)
 - [x] **AGNT-02**: Loading/thinking state indicator with cold start handling (5-30s SDK startup)
-- [ ] **AGNT-03**: Skill invocation badges show which book-genesis skill is active
+- [x] **AGNT-03**: Skill invocation badges show which book-genesis skill is active
 
 ### File Integration
 
@@ -69,9 +69,9 @@
 | CHAT-02 | Phase 1 | Complete |
 | CHAT-03 | Phase 2 | Complete |
 | CHAT-04 | Phase 1 | Complete |
-| AGNT-01 | Phase 3 | Pending |
+| AGNT-01 | Phase 3 | Complete |
 | AGNT-02 | Phase 2 | Complete |
-| AGNT-03 | Phase 3 | Pending |
+| AGNT-03 | Phase 3 | Complete |
 | FILE-01 | Phase 2 | Complete |
 | FILE-02 | Phase 2 | Complete |
 | FILE-03 | Phase 4 | Pending |
