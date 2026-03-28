@@ -15,6 +15,8 @@ The chat interface must feel like talking to Claude Code directly — with full 
 - Reader renders markdown chapters with typography optimized for prose — existing
 - Sidebar navigates between books and chapters — existing
 - DiffView shows word-level diff highlighting — existing
+- Session store infrastructure (in-process Map, heartbeat GC, process cleanup) — Phase 1
+- File watcher infrastructure (chokidar, EventBus, Windows-safe config) — Phase 1
 
 ### Active
 
@@ -90,4 +92,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-27 after initialization*
+*Last updated: 2026-03-28 after Phase 1 completion*
