@@ -17,6 +17,9 @@ The chat interface must feel like talking to Claude Code directly — with full 
 - DiffView shows word-level diff highlighting — existing
 - Session store infrastructure (in-process Map, heartbeat GC, process cleanup) — Phase 1
 - File watcher infrastructure (chokidar, EventBus, Windows-safe config) — Phase 1
+- Streaming chat API (POST /api/chat with Agent SDK query() → SSE) — Phase 2
+- File-change events API (GET /api/events SSE from EventBus) — Phase 2
+- Session lifecycle API (POST/DELETE /api/session + POST /api/heartbeat) — Phase 2
 
 ### Active
 
@@ -92,4 +95,4 @@ This document evolves at phase transitions and milestone boundaries.
 4. Update Context with current state
 
 ---
-*Last updated: 2026-03-28 after Phase 1 completion*
+*Last updated: 2026-03-28 after Phase 2 completion*
