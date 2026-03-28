@@ -13,15 +13,13 @@ export default async function ChapterPage({ params }: PageProps) {
   const bookTitle = bookData?.title || book;
 
   return (
-    <div className="flex min-h-screen">
-      <div className="flex-1 overflow-y-auto">
-        <Reader
-          bookSlug={book}
-          bookTitle={bookTitle}
-          chapterSlug={chapter}
-        />
-      </div>
+    <>
+      <Reader
+        bookSlug={book}
+        bookTitle={bookTitle}
+        chapterSlug={chapter}
+      />
       <Panel />
-    </div>
+    </>
   );
 }
