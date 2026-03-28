@@ -8,7 +8,7 @@ Replace the old JSON-based suggestion system with a persistent Claude Code CLI c
 
 - [x] **Phase 1: Foundation** - Server-side session store, file watcher, and event bus (completed 2026-03-28)
 - [x] **Phase 2: API Layer** - Streaming chat route, file-change SSE, session endpoint (completed 2026-03-28)
-- [ ] **Phase 3: Chat UI** - ChatPanel, SessionContext, book picker, agent visibility
+- [x] **Phase 3: Chat UI** - ChatPanel, SessionContext, book picker, agent visibility (completed 2026-03-28)
 - [ ] **Phase 4: Integration** - DiffView wiring, FloatingToolbar, sidebar context, cleanup
 
 ## Phase Details
@@ -59,7 +59,7 @@ Plans:
 - [x] 03-02-PLAN.md — Create components/SessionContext.tsx — session lifecycle, SSE streaming, file events
 - [x] 03-03-PLAN.md — Create components/ToolCallCard.tsx + components/SkillBadge.tsx — agent visibility
 - [x] 03-04-PLAN.md — Create components/ChatPanel.tsx + components/BookPicker.tsx — full chat interface
-- [ ] 03-05-PLAN.md — Modify app/layout.tsx + app/[book]/[chapter]/page.tsx — 3-column layout wiring
+- [x] 03-05-PLAN.md — Modify app/layout.tsx + app/[book]/[chapter]/page.tsx — 3-column layout wiring
 **UI hint**: yes
 
 ### Phase 4: Integration
@@ -80,5 +80,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-28 |
 | 2. API Layer | 3/3 | Complete   | 2026-03-28 |
-| 3. Chat UI | 4/5 | In Progress|  |
+| 3. Chat UI | 5/5 | Complete   | 2026-03-28 |
 | 4. Integration | 0/TBD | Not started | - |

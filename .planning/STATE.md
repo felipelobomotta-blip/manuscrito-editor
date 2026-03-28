@@ -2,15 +2,15 @@
 gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
-status: executing
-stopped_at: Completed 03-04-PLAN.md
-last_updated: "2026-03-28T06:39:52.699Z"
+status: verifying
+stopped_at: "Checkpoint: 03-05 Task 3 — human verify 3-column layout"
+last_updated: "2026-03-28T06:40:41.090Z"
 last_activity: 2026-03-28
 progress:
   total_phases: 4
-  completed_phases: 2
+  completed_phases: 3
   total_plans: 10
-  completed_plans: 9
+  completed_plans: 10
   percent: 0
 ---
 
@@ -27,7 +27,7 @@ See: .planning/PROJECT.md (updated 2026-03-27)
 
 Phase: 03 (chat-ui) — EXECUTING
 Plan: 5 of 5
-Status: Ready to execute
+Status: Phase complete — ready for verification
 Last activity: 2026-03-28
 
 Progress: [░░░░░░░░░░] 0%
@@ -61,6 +61,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 03-chat-ui P03 | 8 | 2 tasks | 2 files |
 | Phase 03-chat-ui P02 | 2 | 1 tasks | 1 files |
 | Phase 03-chat-ui P04 | 10 | 2 tasks | 2 files |
+| Phase 03-chat-ui P05 | 8 | 2 tasks | 2 files |
 
 ## Accumulated Context
 
@@ -93,6 +94,8 @@ Recent decisions affecting current work:
 - [Phase 03-chat-ui]: Flat message style (no bubbles) — terminal-like, matches Claude Code web aesthetic
 - [Phase 03-chat-ui]: SystemMessage init subtype omitted from render — not useful to show
 - [Phase 03-chat-ui]: Streaming cursor via inline span with animate-pulse — no extra CSS needed
+- [Phase 03-chat-ui]: h-screen overflow-hidden on root flex container enables independent column scrolling (Pitfall 4 fix)
+- [Phase 03-chat-ui]: SessionProvider as client boundary in Server Component layout.tsx — layout.tsx keeps metadata export, SessionProvider is 'use client' wrapper
 
 ### Pending Todos
 
@@ -106,6 +109,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-28T06:39:52.696Z
-Stopped at: Completed 03-04-PLAN.md
+Last session: 2026-03-28T06:40:41.087Z
+Stopped at: Checkpoint: 03-05 Task 3 — human verify 3-column layout
 Resume file: None

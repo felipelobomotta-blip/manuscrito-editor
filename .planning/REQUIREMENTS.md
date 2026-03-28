@@ -27,8 +27,8 @@
 
 ### Layout & Navigation
 
-- [ ] **LAYO-01**: Side-by-side layout: chat panel + manuscript reader
-- [ ] **LAYO-02**: Sidebar persists for book/chapter navigation
+- [x] **LAYO-01**: Side-by-side layout: chat panel + manuscript reader
+- [x] **LAYO-02**: Sidebar persists for book/chapter navigation
 - [x] **LAYO-03**: Switching chapters updates reader and optionally informs chat context
 
 ### Cleanup
@@ -76,8 +76,8 @@
 | FILE-02 | Phase 2 | Complete |
 | FILE-03 | Phase 4 | Pending |
 | FILE-04 | Phase 4 | Pending |
-| LAYO-01 | Phase 3 | Pending |
-| LAYO-02 | Phase 3 | Pending |
+| LAYO-01 | Phase 3 | Complete |
+| LAYO-02 | Phase 3 | Complete |
 | LAYO-03 | Phase 3 | Complete |
 | CLEN-01 | Phase 4 | Pending |
 | CLEN-02 | Phase 4 | Pending |
