@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Phase 1 context gathered
-last_updated: "2026-03-28T00:07:50.912Z"
-last_activity: 2026-03-28 -- Phase 01 execution started
+stopped_at: Completed 01-foundation-01-PLAN.md
+last_updated: "2026-03-28T00:10:44.470Z"
+last_activity: 2026-03-28
 progress:
   total_phases: 4
   completed_phases: 0
   total_plans: 2
-  completed_plans: 0
+  completed_plans: 1
   percent: 0
 ---
 
@@ -26,9 +26,9 @@ See: .planning/PROJECT.md (updated 2026-03-27)
 ## Current Position
 
 Phase: 01 (foundation) — EXECUTING
-Plan: 1 of 2
-Status: Executing Phase 01
-Last activity: 2026-03-28 -- Phase 01 execution started
+Plan: 2 of 2
+Status: Ready to execute
+Last activity: 2026-03-28
 
 Progress: [░░░░░░░░░░] 0%
 
@@ -52,6 +52,7 @@ Progress: [░░░░░░░░░░] 0%
 - Trend: -
 
 *Updated after each plan completion*
+| Phase 01-foundation P01 | 2 | 2 tasks | 4 files |
 
 ## Accumulated Context
 
@@ -64,6 +65,8 @@ Recent decisions affecting current work:
 - Pending: Chat replaces old suggestion/rewrite system
 - Pending: Persistent session per tab
 - Pending: User selects working directory
+- [Phase 01-foundation]: Module-level singleton pattern for EventBus — no class wrapper, no default export, matches Node.js module caching guarantees
+- [Phase 01-foundation]: setMaxListeners(50) caps listeners to 50 — one per concurrent SSE connection, prevents false memory-leak warnings
 
 ### Pending Todos
 
@@ -77,6 +80,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-27T23:44:25.248Z
-Stopped at: Phase 1 context gathered
-Resume file: .planning/phases/01-foundation/01-CONTEXT.md
+Last session: 2026-03-28T00:10:44.467Z
+Stopped at: Completed 01-foundation-01-PLAN.md
+Resume file: None

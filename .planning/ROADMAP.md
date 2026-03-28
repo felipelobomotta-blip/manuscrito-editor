@@ -23,7 +23,7 @@ Replace the old JSON-based suggestion system with a persistent Claude Code CLI c
   3. Process cleanup handlers fire on `SIGTERM`/`exit` and do not leave orphaned Claude child processes after hot reload
 **Plans**: 2 plans
 Plans:
-- [ ] 01-01-PLAN.md — Install packages, update next.config.ts, create lib/event-bus.ts
+- [x] 01-01-PLAN.md — Install packages, update next.config.ts, create lib/event-bus.ts
 - [ ] 01-02-PLAN.md — Create lib/session-store.ts and lib/file-watcher.ts
 **UI hint**: no
 
@@ -68,7 +68,7 @@ Plans:
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. Foundation | 0/2 | Not started | - |
+| 1. Foundation | 1/2 | In Progress|  |
 | 2. API Layer | 0/TBD | Not started | - |
 | 3. Chat UI | 0/TBD | Not started | - |
 | 4. Integration | 0/TBD | Not started | - |
