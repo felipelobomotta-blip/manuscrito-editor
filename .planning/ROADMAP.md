@@ -40,7 +40,7 @@ Plans:
 Plans:
 - [x] 02-01-PLAN.md — Create app/api/session/route.ts (POST + DELETE) and app/api/heartbeat/route.ts (POST)
 - [ ] 02-02-PLAN.md — Create app/api/chat/route.ts — streaming SSE via Agent SDK query()
-- [ ] 02-03-PLAN.md — Create app/api/events/route.ts — persistent SSE for file-change events
+- [x] 02-03-PLAN.md — Create app/api/events/route.ts — persistent SSE for file-change events
 **UI hint**: no
 
 ### Phase 3: Chat UI
@@ -73,6 +73,6 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-28 |
-| 2. API Layer | 1/3 | In Progress|  |
+| 2. API Layer | 2/3 | In Progress|  |
 | 3. Chat UI | 0/TBD | Not started | - |
 | 4. Integration | 0/TBD | Not started | - |
