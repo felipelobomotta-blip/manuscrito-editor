@@ -107,6 +107,14 @@ None - no external service configuration required.
 - Phase 2 SSE route can subscribe to `eventBus.on('file-change', ...)` when built
 - Both native packages excluded from webpack via serverExternalPackages — no bundling issues expected
 
+## Self-Check: PASSED
+
+- lib/event-bus.ts: FOUND
+- next.config.ts: FOUND
+- Commit e2114b9: FOUND
+- Commit e070e57: FOUND
+- TypeScript compilation: zero errors
+
 ---
 *Phase: 01-foundation*
 *Completed: 2026-03-28*
