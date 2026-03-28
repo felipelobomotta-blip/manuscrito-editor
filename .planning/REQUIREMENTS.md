@@ -21,7 +21,7 @@
 ### File Integration
 
 - [ ] **FILE-01**: Reader panel auto-refreshes when Claude edits manuscript files
-- [ ] **FILE-02**: File watcher monitors active book directory for changes
+- [x] **FILE-02**: File watcher monitors active book directory for changes
 - [ ] **FILE-03**: Diff view shows inline changes when files are modified
 - [ ] **FILE-04**: FloatingToolbar sends selected text to chat as context/prompt prefix
 
@@ -73,7 +73,7 @@
 | AGNT-02 | Phase 2 | Pending |
 | AGNT-03 | Phase 3 | Pending |
 | FILE-01 | Phase 2 | Pending |
-| FILE-02 | Phase 2 | Pending |
+| FILE-02 | Phase 2 | Complete |
 | FILE-03 | Phase 4 | Pending |
 | FILE-04 | Phase 4 | Pending |
 | LAYO-01 | Phase 3 | Pending |

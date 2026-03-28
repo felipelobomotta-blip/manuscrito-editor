@@ -38,7 +38,7 @@ Plans:
   4. Session resume (`resume: sessionId`) carries conversation context across multiple sequential requests
 **Plans**: 3 plans
 Plans:
-- [ ] 02-01-PLAN.md — Create app/api/session/route.ts (POST + DELETE) and app/api/heartbeat/route.ts (POST)
+- [x] 02-01-PLAN.md — Create app/api/session/route.ts (POST + DELETE) and app/api/heartbeat/route.ts (POST)
 - [ ] 02-02-PLAN.md — Create app/api/chat/route.ts — streaming SSE via Agent SDK query()
 - [ ] 02-03-PLAN.md — Create app/api/events/route.ts — persistent SSE for file-change events
 **UI hint**: no
@@ -73,6 +73,6 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-28 |
-| 2. API Layer | 0/3 | Not started | - |
+| 2. API Layer | 1/3 | In Progress|  |
 | 3. Chat UI | 0/TBD | Not started | - |
 | 4. Integration | 0/TBD | Not started | - |
