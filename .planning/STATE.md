@@ -3,14 +3,14 @@ gsd_state_version: 1.0
 milestone: v1.0
 milestone_name: milestone
 status: executing
-stopped_at: Completed 03-03-PLAN.md
-last_updated: "2026-03-28T06:35:38.819Z"
+stopped_at: Completed 03-02-PLAN.md
+last_updated: "2026-03-28T06:36:27.200Z"
 last_activity: 2026-03-28
 progress:
   total_phases: 4
   completed_phases: 2
   total_plans: 10
-  completed_plans: 7
+  completed_plans: 8
   percent: 0
 ---
 
@@ -26,7 +26,7 @@ See: .planning/PROJECT.md (updated 2026-03-27)
 ## Current Position
 
 Phase: 03 (chat-ui) — EXECUTING
-Plan: 3 of 5
+Plan: 4 of 5
 Status: Ready to execute
 Last activity: 2026-03-28
 
@@ -59,6 +59,7 @@ Progress: [░░░░░░░░░░] 0%
 | Phase 02-api-layer P02 | 8 | 1 tasks | 1 files |
 | Phase 03-chat-ui P01 | 5 | 1 tasks | 1 files |
 | Phase 03-chat-ui P03 | 8 | 2 tasks | 2 files |
+| Phase 03-chat-ui P02 | 2 | 1 tasks | 1 files |
 
 ## Accumulated Context
 
@@ -86,6 +87,8 @@ Recent decisions affecting current work:
 - [Phase 03-chat-ui]: getToolIcon uses Unicode escapes (not literal emoji) to avoid Next.js 16 RSC Unicode bug
 - [Phase 03-chat-ui]: Collapsed by default (useState false) per D-24 — user expands when curious, not forced to see every tool call
 - [Phase 03-chat-ui]: Violet pill (bg-violet-900/40) for SkillBadge to visually differentiate from zinc tool call cards
+- [Phase 03-chat-ui]: streamingTextRef synced via useEffect to prevent stale closure in done handler — lets final AssistantMessage capture fully accumulated text
+- [Phase 03-chat-ui]: startSession resets sessionId+messages on book switch — prevents stale context from prior book leaking into new session
 
 ### Pending Todos
 
@@ -99,6 +102,6 @@ None yet.
 
 ## Session Continuity
 
-Last session: 2026-03-28T06:35:38.815Z
-Stopped at: Completed 03-03-PLAN.md
+Last session: 2026-03-28T06:36:27.197Z
+Stopped at: Completed 03-02-PLAN.md
 Resume file: None

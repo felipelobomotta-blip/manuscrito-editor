@@ -56,7 +56,7 @@ Plans:
 **Plans**: 5 plans
 Plans:
 - [x] 03-01-PLAN.md — Create lib/chat-types.ts — shared SSE types, ChatMessage union, skill detection
-- [ ] 03-02-PLAN.md — Create components/SessionContext.tsx — session lifecycle, SSE streaming, file events
+- [x] 03-02-PLAN.md — Create components/SessionContext.tsx — session lifecycle, SSE streaming, file events
 - [x] 03-03-PLAN.md — Create components/ToolCallCard.tsx + components/SkillBadge.tsx — agent visibility
 - [ ] 03-04-PLAN.md — Create components/ChatPanel.tsx + components/BookPicker.tsx — full chat interface
 - [ ] 03-05-PLAN.md — Modify app/layout.tsx + app/[book]/[chapter]/page.tsx — 3-column layout wiring
@@ -80,5 +80,5 @@ Plans:
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-28 |
 | 2. API Layer | 3/3 | Complete   | 2026-03-28 |
-| 3. Chat UI | 2/5 | In Progress|  |
+| 3. Chat UI | 3/5 | In Progress|  |
 | 4. Integration | 0/TBD | Not started | - |
