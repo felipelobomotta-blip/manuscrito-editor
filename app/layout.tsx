@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { Sidebar } from "@/components/Sidebar";
 import { EditorProvider } from "@/components/EditorProvider";
+import { SessionProvider } from "@/components/SessionContext";
+import { ChatPanel } from "@/components/ChatPanel";
 
 export const metadata: Metadata = {
   title: "Manuscrito Editor",
@@ -23,10 +25,13 @@ export default function RootLayout({
       </head>
       <body className="bg-zinc-950 text-zinc-100 font-sans antialiased">
         <EditorProvider>
-          <div className="flex min-h-screen">
-            <Sidebar />
-            <main className="flex-1 overflow-y-auto">{children}</main>
-          </div>
+          <SessionProvider>
+            <div className="flex h-screen overflow-hidden">
+              <Sidebar />
+              <ChatPanel />
+              <main className="flex-1 overflow-y-auto">{children}</main>
+            </div>
+          </SessionProvider>
         </EditorProvider>
       </body>
     </html>
