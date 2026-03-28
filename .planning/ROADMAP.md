@@ -7,7 +7,7 @@ Replace the old JSON-based suggestion system with a persistent Claude Code CLI c
 ## Phases
 
 - [x] **Phase 1: Foundation** - Server-side session store, file watcher, and event bus (completed 2026-03-28)
-- [ ] **Phase 2: API Layer** - Streaming chat route, file-change SSE, session endpoint
+- [x] **Phase 2: API Layer** - Streaming chat route, file-change SSE, session endpoint (completed 2026-03-28)
 - [ ] **Phase 3: Chat UI** - ChatPanel, SessionContext, book picker, agent visibility
 - [ ] **Phase 4: Integration** - DiffView wiring, FloatingToolbar, sidebar context, cleanup
 
@@ -39,7 +39,7 @@ Plans:
 **Plans**: 3 plans
 Plans:
 - [x] 02-01-PLAN.md — Create app/api/session/route.ts (POST + DELETE) and app/api/heartbeat/route.ts (POST)
-- [ ] 02-02-PLAN.md — Create app/api/chat/route.ts — streaming SSE via Agent SDK query()
+- [x] 02-02-PLAN.md — Create app/api/chat/route.ts — streaming SSE via Agent SDK query()
 - [x] 02-03-PLAN.md — Create app/api/events/route.ts — persistent SSE for file-change events
 **UI hint**: no
 
@@ -73,6 +73,6 @@ Plans:
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. Foundation | 2/2 | Complete   | 2026-03-28 |
-| 2. API Layer | 2/3 | In Progress|  |
+| 2. API Layer | 3/3 | Complete   | 2026-03-28 |
 | 3. Chat UI | 0/TBD | Not started | - |
 | 4. Integration | 0/TBD | Not started | - |

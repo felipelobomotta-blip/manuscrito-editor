@@ -7,15 +7,15 @@
 
 ### Chat & Session
 
-- [ ] **CHAT-01**: User can send messages via chat interface and receive streaming token responses
+- [x] **CHAT-01**: User can send messages via chat interface and receive streaming token responses
 - [x] **CHAT-02**: Session persists across messages within the same browser tab (resume via sessionId)
-- [ ] **CHAT-03**: User can abort/cancel generation mid-stream
+- [x] **CHAT-03**: User can abort/cancel generation mid-stream
 - [x] **CHAT-04**: User can select working directory (book folder) before starting a session
 
 ### Agent Visibility
 
 - [ ] **AGNT-01**: Chat displays tool calls inline (file edits, reads, commands Claude is executing)
-- [ ] **AGNT-02**: Loading/thinking state indicator with cold start handling (5-30s SDK startup)
+- [x] **AGNT-02**: Loading/thinking state indicator with cold start handling (5-30s SDK startup)
 - [ ] **AGNT-03**: Skill invocation badges show which book-genesis skill is active
 
 ### File Integration
@@ -65,12 +65,12 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| CHAT-01 | Phase 2 | Pending |
+| CHAT-01 | Phase 2 | Complete |
 | CHAT-02 | Phase 1 | Complete |
-| CHAT-03 | Phase 2 | Pending |
+| CHAT-03 | Phase 2 | Complete |
 | CHAT-04 | Phase 1 | Complete |
 | AGNT-01 | Phase 3 | Pending |
-| AGNT-02 | Phase 2 | Pending |
+| AGNT-02 | Phase 2 | Complete |
 | AGNT-03 | Phase 3 | Pending |
 | FILE-01 | Phase 2 | Complete |
 | FILE-02 | Phase 2 | Complete |
